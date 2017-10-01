@@ -8,3 +8,4 @@ components
 coverage
 *.orig
 .idea
+config.bat
